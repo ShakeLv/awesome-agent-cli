@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/tools-45-blue" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-46-blue" alt="Tools">
   <img src="https://img.shields.io/badge/AI%20scored-5%20dimensions-blueviolet" alt="AI Scored">
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
@@ -56,7 +56,7 @@
 
 ## 收录标准
 
-我们扫描了 npm、brew、pip 上数百个 CLI 工具，最终收录 **45** 个符合 AI 友好标准的。
+我们扫描了 npm、brew、pip 上数百个 CLI 工具，最终收录 **46** 个符合 AI 友好标准的。
 
 **至少满足以下 2 条即可入选：**
 
@@ -86,7 +86,7 @@
 | [💼 办公协作](#-办公协作) | 6 | [☁️ 云服务 / DevOps](#-云服务--devops) | 6 |
 | [🎬 多媒体处理](#-多媒体处理) | 3 | [💳 支付 / 金融](#-支付--金融) | 1 |
 | [🤖 AI / ML 工具](#-ai--ml-工具) | 8 | [🎵 生活娱乐](#-生活娱乐) | 1 |
-| [💻 开发运维](#-开发运维) | 11 | [🔍 数据 / 搜索](#-数据--搜索) | 2 |
+| [💻 开发运维](#-开发运维) | 11 | [🔍 数据 / 搜索](#-数据--搜索) | 3 |
 | [🧩 Agent 基础设施](#-agent-基础设施) | 6 | [🛒 电商 / 零售](#-电商--零售) | 1 |
 
 **[📊 AI 兼容度评分](#-ai-兼容度评分)** · **[🔌 跨 AI 平台使用](#-跨-ai-平台使用)** · **[🛡️ 安全须知](#-安全须知)** · **[🌐 生态工具](#-生态工具)** · **[🚀 一键安装](#-一键安装脚本)**
@@ -194,6 +194,7 @@ AI 直接管理云基础设施。
 |------|------|------|:-------:|:---:|:------:|
 | **[Supabase CLI](https://supabase.com)** | 数据库/认证/存储管理 | `brew install supabase/tap/supabase` | ⭐⭐⭐ | ❌ | ❌ |
 | **[Prisma CLI](https://www.prisma.io)** | 数据模型/迁移/代码生成 | `npm i -g prisma` | ⭐⭐⭐ | ❌ | ❌ |
+| **[Remio CLI](https://remio.ai)** | 通过 Remio 桌面客户端查询本地 AI 记忆和个人知识库，覆盖已索引的文件、网页、会议、邮件、消息和笔记 | `先从 https://remio.ai 安装 Remio 桌面客户端，再使用内置 remio CLI` | ⭐⭐⭐⭐ | ❌ | ✅ |
 
 **[`^ 回到目录 ^`](#目录)**
 

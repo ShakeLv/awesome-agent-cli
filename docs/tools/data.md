@@ -55,3 +55,30 @@ prisma migrate diff --preview-feature
 # 数据库管理界面
 prisma studio
 ```
+
+---
+
+## Remio CLI
+
+> 本地 AI 记忆和个人知识库检索
+
+| 维度 | 详情 |
+|------|------|
+| **安装** | 先从 [remio.ai](https://remio.ai) 安装 Remio 桌面客户端，再使用内置 `remio` CLI |
+| **网站** | [remio.ai](https://remio.ai) |
+| **AI 评分** | ⭐⭐⭐⭐ (18/25) |
+
+### 典型场景
+
+```bash
+# 查询本地知识库
+remio rag "Summarize my notes about the Q2 launch plan"
+
+# 搜索已索引的笔记
+remio search_notes --query "customer interview"
+
+# 读取本地办公文件或音视频转写
+remio read_file ./meeting-recording.mp4
+```
+
+Remio CLI 依赖 Remio 桌面客户端，不是独立的 memory backend。它的优势是让 Agent 调用同一份本地索引和向量上下文，而不是反复 grep、扫描文件或把大量原文塞进上下文窗口。

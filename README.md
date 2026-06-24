@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="https://awesome.re"><img src="https://awesome.re/badge.svg" alt="Awesome"></a>
-  <img src="https://img.shields.io/badge/tools-45-blue" alt="Tools">
+  <img src="https://img.shields.io/badge/tools-46-blue" alt="Tools">
   <img src="https://img.shields.io/badge/AI%20scored-5%20dimensions-blueviolet" alt="AI Scored">
   <a href="https://opensource.org/licenses/MIT"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT"></a>
   <a href="CONTRIBUTING.md"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg" alt="PRs Welcome"></a>
@@ -56,7 +56,7 @@ A single CLI tool bundles execution, protocol (MCP), and documentation (Skills) 
 
 ## Inclusion Criteria
 
-We scanned hundreds of CLI tools across npm, brew, and pip — **45** made the cut.
+We scanned hundreds of CLI tools across npm, brew, and pip — **46** made the cut.
 
 **A tool must meet at least 2 of these criteria:**
 
@@ -86,7 +86,7 @@ We scanned hundreds of CLI tools across npm, brew, and pip — **45** made the c
 | [💼 Office & Collaboration](#-office--collaboration) | 6 | [☁️ Cloud / DevOps](#-cloud--devops) | 6 |
 | [🎬 Media Processing](#-media-processing) | 3 | [💳 Payments](#-payments) | 1 |
 | [🤖 AI / ML Tools](#-ai--ml-tools) | 8 | [🎵 Lifestyle](#-lifestyle) | 1 |
-| [💻 Development](#-development) | 11 | [🔍 Data / Search](#-data--search) | 2 |
+| [💻 Development](#-development) | 11 | [🔍 Data / Search](#-data--search) | 3 |
 | [🧩 Agent Infrastructure](#-agent-infrastructure) | 6 | [🛒 E-commerce](#-e-commerce) | 1 |
 
 **[📊 Scoring](#-ai-compatibility-scoring)** · **[🔌 Cross-Platform](#-cross-platform-usage)** · **[🛡️ Security](#-security-notice)** · **[🌐 Ecosystem](#-ecosystem)** · **[🚀 Install Script](#-install-script)**
@@ -194,6 +194,7 @@ AI manages cloud infrastructure directly.
 |------|-------------|---------|:--------:|:---:|:------:|
 | **[Supabase CLI](https://supabase.com)** | Database / auth / storage management | `brew install supabase/tap/supabase` | ⭐⭐⭐ | ❌ | ❌ |
 | **[Prisma CLI](https://www.prisma.io)** | Data modeling / migrations / codegen | `npm i -g prisma` | ⭐⭐⭐ | ❌ | ❌ |
+| **[Remio CLI](https://remio.ai)** | Local AI memory and personal knowledge base CLI for querying indexed files, webpages, meetings, emails, messages, and notes through the Remio desktop app | `Install the Remio desktop app from https://remio.ai, then use the bundled remio CLI` | ⭐⭐⭐⭐ | ❌ | ✅ |
 
 **[`^ back to top ^`](#table-of-contents)**
 

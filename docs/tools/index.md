@@ -77,6 +77,7 @@
 |------|------|------|:-------:|:---:|:------:|
 | **[Supabase CLI](https://supabase.com)** | 数据库/认证/存储管理 | `brew install supabase/tap/supabase` | ⭐⭐⭐ | ❌ | ❌ |
 | **[Prisma CLI](https://www.prisma.io)** | 数据模型/迁移/代码生成 | `npm i -g prisma` | ⭐⭐⭐ | ❌ | ❌ |
+| **[Remio CLI](https://remio.ai)** | 通过 Remio 桌面客户端查询本地 AI 记忆和个人知识库，覆盖已索引的文件、网页、会议、邮件、消息和笔记 | `先从 https://remio.ai 安装 Remio 桌面客户端，再使用内置 remio CLI` | ⭐⭐⭐⭐ | ❌ | ✅ |
 
 ---
 

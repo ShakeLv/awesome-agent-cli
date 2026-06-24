@@ -1051,6 +1051,28 @@
         "contextSize": 4
       },
       "tags": ["open-source", "agent-runner", "composable"]
+    },
+    {
+      "name": "Remio CLI",
+      "id": "remio-cli",
+      "category": "data",
+      "description": "Remio 桌面客户端的本地 AI 记忆和个人知识库 CLI，让 Agent 查询已索引的文件、网页、会议、邮件、消息和笔记",
+      "install": "Install the Remio desktop app from https://remio.ai, then use the bundled remio CLI",
+      "repo": "https://remio.ai",
+      "website": "https://remio.ai",
+      "hasSkills": true,
+      "hasMCP": false,
+      "hasJSON": false,
+      "hasNonInteractive": true,
+      "hasDryRun": false,
+      "score": {
+        "aiDesign": 4,
+        "structuredOutput": 2,
+        "selfDiscovery": 4,
+        "preview": 3,
+        "contextSize": 5
+      },
+      "tags": ["local-first", "knowledge-base", "memory", "agent-context"]
     }
   ]
 }
