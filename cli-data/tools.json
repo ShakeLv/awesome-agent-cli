@@ -1254,7 +1254,7 @@
       "id": "open-agent-relay",
       "category": "agent-infra",
       "description": "将现有本地 Agent 或自动化发布为可信局域网能力，供队友或其他 Agent 通过 JSON CLI 调用",
-      "install": "pipx install git+https://github.com/ShakespeareLabs/open-agent-relay.git@main",
+      "install": "pipx install open-agent-relay",
       "repo": "https://github.com/ShakespeareLabs/open-agent-relay",
       "website": "https://github.com/ShakespeareLabs/open-agent-relay#readme",
       "hasSkills": false,
